@@ -11,6 +11,16 @@
 5. Open the card in your browser to preview it.
 6. Submit your card to the repository for review.
 
+## Adding artwork
+
+1. Save your artwork as a PNG or JPEG image. A 4:3 image fits the card artwork area best. Use original artwork or artwork you have permission to share.
+2. Open an image-to-Base64 converter and select your image. Copy the complete **data URL**, not just the Base64 characters. It should start with `data:image/png;base64,` or `data:image/jpeg;base64,`.
+3. Open your card HTML file in a text editor and find the `<img class="art"` tag.
+4. Replace everything between the quotes of `src="..."` with the complete data URL. Keep the quotes and do not add spaces or line breaks.
+5. Change the `alt` text to describe your artwork. Save the file and reopen it in your browser to check the image.
+
+The image is embedded in the HTML, so the finished card can be opened offline without a separate image file. Keep your original image as a backup. If the artwork does not appear, check that you copied the full data URL and kept both quotation marks.
+
 ## Official elements
 
 fire, water, nature, earth, electric, ice, wind, metal, light, dark,
