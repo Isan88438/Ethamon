@@ -8,7 +8,7 @@
 <body>
 <!-- CARD TEMPLATE
      Replace the placeholder text with your own card details.
-     Keep the labels and HTML structure. See the README for artwork instructions. -->
+     Keep the labels and HTML structure. -->
 
 <article class="card">
   <header>
@@ -16,7 +16,21 @@
     <strong>HP: Put HP amount here</strong>
   </header>
 
-  <!-- ARTWORK: Paste your complete Base64 image data URL inside src="". -->
+  <!-- ADDING ARTWORK
+       1. Choose a PNG or JPEG image of your creature.
+       2. Open an image-to-Base64 converter and select your image.
+       3. Copy the complete data URL, not just the Base64 characters.
+       4. Paste it between the quotation marks in src="" below.
+       5. Change the alt text to describe your artwork.
+
+       The data URL should begin with:
+       data:image/png;base64,
+       or data:image/jpeg;base64,
+
+       Keep both quotation marks. Do not add spaces or line breaks
+       inside the data URL. The image is embedded in this HTML file,
+       so the card can be opened offline. Keep your original image
+       as a backup. -->
   <div class="artwork">
     <img class="art" alt="Describe your creature artwork here" src="">
   </div>
