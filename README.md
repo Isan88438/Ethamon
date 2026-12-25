@@ -50,7 +50,7 @@ Other fields are optional unless the template marks them required. Additional lo
 
 ### Combat stats and labels
 
-Every creature has a Health stat and a Speed stat. Use explicit labels so readers can distinguish card stats: Health, Speed, Damage, Energy cost and Effect. Speed is a relative measure of how quickly a creature can move and react; higher values mean faster creatures. There is no fixed maximum Speed value yet, and exact battle timing rules are not defined. For example, `Health: 80`, `Speed: 5`, `Damage: 10` and `Energy cost: 2`.
+Every creature has Health, Speed and Energy stats. Use explicit labels so readers can distinguish card stats and attack details: Health, Speed, Energy, Damage, Energy cost and Effect. Speed is a relative measure of how quickly a creature can move and react; higher values mean faster creatures. There is no fixed maximum Speed value yet.\n\nEnergy is that creature’s battle-long energy supply. It starts the battle with Energy equal to the value printed on its card. Using an attack consumes the listed Energy cost. Energy does not naturally regenerate during a battle; it can only be restored by an ability or effect that explicitly says so. A creature cannot use an attack if it has less Energy remaining than that attack costs. Energy is tracked separately for each creature. For example, `Health: 80`, `Speed: 5`, `Energy: 5`, `Damage: 10` and `Energy cost: 2`.
 
 ## Security and compatibility
 
