@@ -32,6 +32,19 @@ Foundational elements: Fire, Water, Nature, Rock and Air.
 - Ethamon has no universal elemental weaknesses or resistances.
 - Initial design identities (guidelines, not strict restrictions): Fire focuses on aggression and burning; Water on healing and adaptability; Nature on regeneration and growth; Rock on defence and endurance; Air on speed and movement.
 
+## Card classification
+
+All Ethamon cards represent creatures. There is no separate card-type field.
+
+### Rarity
+
+- **Base:** Regular cards, the most widely available.
+- **Rare:** Harder to obtain than Base cards.
+- **Epic:** Significantly harder to obtain than Rare cards.
+- **Apex:** The highest rarity, reserved for the rarest and hardest-to-obtain cards.
+
+Rarity describes availability, not automatic battle strength. Exact acquisition odds and distribution are not yet defined.
+
 Other fields are optional unless the template marks them required. Additional lore sections are welcome.
 
 ## Security and compatibility
