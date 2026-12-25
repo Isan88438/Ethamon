@@ -23,11 +23,16 @@ The image is embedded in the HTML, so the finished card can be opened offline wi
 
 ## Official elements
 
-fire, water, nature, earth, electric, ice, wind, metal, light, dark,
-mind, spirit, neutral.
+Foundational elements: Fire, Water, Nature, Rock and Air.
 
-Cards may use more than one element. Other fields are optional unless
-the template marks them required. Additional lore sections are welcome.
+- Every card must have exactly one or two different official elements.
+- Future expansions may introduce additional elements.
+- Elements influence gameplay through attacks, abilities and effects.
+- Dual-element cards can combine the gameplay identities of both elements.
+- Ethamon has no universal elemental weaknesses or resistances.
+- Initial design identities (guidelines, not strict restrictions): Fire focuses on aggression and burning; Water on healing and adaptability; Nature on regeneration and growth; Rock on defence and endurance; Air on speed and movement.
+
+Other fields are optional unless the template marks them required. Additional lore sections are welcome.
 
 ## Security and compatibility
 
