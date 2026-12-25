@@ -1,74 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Greenaria</title></head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Put creature name here</title>
+</head>
 <body>
-<!-- Edit only the labelled card fields below. -->
+<!-- CARD TEMPLATE
+     Replace the placeholder text with your own card details.
+     Keep the labels and HTML structure. See the README for artwork instructions. -->
 
 <article class="card">
-  <!-- Edit the card name and HP here. -->
   <header>
-    <h1>Greenaria</h1>
-    <strong>HP: 80</strong>
+    <h1>Put creature name here</h1>
+    <strong>HP: Put HP amount here</strong>
   </header>
 
-  <!-- ARTWORK
-       Paste the complete image data URL between the src quotes below.
-       It starts with data:image/png;base64, or data:image/jpeg;base64,
-       followed by your Base64 text. Do not add spaces or line breaks.
-       Keep the quotation marks and update the alt description.
-       Leave src empty until you have artwork. The card will show a blank box.
-       See the README for step-by-step instructions. -->
+  <!-- ARTWORK: Paste your complete Base64 image data URL inside src="". -->
   <div class="artwork">
-    <img class="art" alt="Describe your creature artwork" src="">
+    <img class="art" alt="Describe your creature artwork here" src="">
   </div>
 
-  <!-- ELEMENTS: Choose one or two different official elements:
-       Fire, Water, Nature, Rock, Air. -->
-  <p class="meta">Nature · Base · Stage: 0</p>
+  <!-- CARD DETAILS: Choose one or two different elements.
+       Choose a rarity and enter the creature's evolution stage. -->
+  <p class="meta">Put element(s) here · Put rarity here · Stage: Put number here</p>
 
-  <!-- EVOLUTION: Stage 0 has no predecessor. Remove this section for Stage 0.
-       For Stage 1 or higher, add a section like:
+  <!-- EVOLVES FROM: Stage 0 has no previous creature.
+       For Stage 1 or higher, replace this comment with:
        <section>
          <h2>Evolves from</h2>
-         <p><a href="./greenaria.html">Greenaria</a></p>
-         <p>Requirement: Use a Nature Stone.</p>
+         <p><a href="./previous-creature.html">Put previous creature name here</a></p>
+         <p>Requirement: Put evolution requirement here</p>
        </section>
-       Link to the immediately previous stage and use the same requirement
-       listed on that card's Evolves into entry. -->
+       Link to the creature's HTML file. -->
 
-  <!-- EVOLVES INTO: Add this section only when a next-stage creature is known.
-       Repeat the entry for each possible evolution:
+  <!-- EVOLVES INTO: Add this section if this creature can evolve.
+       Repeat the section for each possible evolution:
        <section>
          <h2>Evolves into</h2>
-         <p><a href="./next-creature.html">Next Creature</a></p>
-         <p>Requirement: Use a Nature Stone.</p>
-       </section>
-       Replace the example name, filename and requirement with the real values.
-       The target must be exactly one stage higher. -->
+         <p><a href="./next-creature.html">Put next creature name here</a></p>
+         <p>Requirement: Put evolution requirement here</p>
+       </section> -->
 
-  <!-- ATTACK: Use explicit labels for damage, energy cost and effect.
-       Copy this section for each additional attack. -->
+  <!-- ATTACK: Copy this section for each additional attack. -->
   <section>
-    <h2>Vine Whip</h2>
-    <p>Damage: 10</p>
-    <p>Energy cost: 2</p>
-    <p>Effect: Hit the opposing creature with a whip.</p>
-</section>
-
-  <!-- OPTIONAL CREATIVE WRITING
-       Add as many sections as you want: habitat, history, personality,
-       relationships, creator notes, or other information.
-       These sections are for reading and do not automatically affect gameplay. -->
-  <section>
-    <h2>Description</h2>
-    <p>A green shrub that... seems alive. Despite it looking weak, it was the first, it has seen everything.</p>
+    <h2>Put attack name here</h2>
+    <p>Damage: Put damage amount here</p>
+    <p>Energy cost: Put energy cost here</p>
+    <p>Effect: Put attack description here</p>
   </section>
 
-  <footer>Created by Your creator name</footer>
+  <section>
+    <h2>Description</h2>
+    <p>Put creature description here</p>
+  </section>
+
+  <footer>Created by Put creator name here</footer>
 </article>
-<!-- DO NOT EDIT BELOW: shared Ethamon rendering. Update through the template sync process. -->
+
+<!-- DO NOT EDIT BELOW THIS LINE. -->
 <style>
-*{box-sizing:border-box}body{margin:0;padding:24px;background:#222;color:#282018;font:16px/1.5 system-ui,sans-serif}.card{max-width:440px;margin:auto;padding:16px;border:5px solid #6b9852;border-radius:18px;background:#fff9ef;box-shadow:0 8px 24px #0005}header{display:flex;justify-content:space-between;gap:10px;align-items:baseline}h1,h2,p{margin:0 0 10px}h1{font-size:1.6rem}h2{font-size:1.05rem}.art{display:block;width:100%;height:auto;background:#eee;border:2px solid #6b9852}.artwork{width:100%;aspect-ratio:4/3;background:#eee;border:2px solid #6b9852}.artwork:has(.art[src]:not([src=""])){aspect-ratio:auto;background:none;border:0}.art[src=""]{display:none}.meta{font-size:.9rem;margin:8px 0 16px}section{border-top:1px solid #d4c6b4;padding-top:12px;margin-top:12px}footer{margin-top:16px;font-size:.8rem}
+*{box-sizing:border-box}
+body{margin:0;padding:24px;background:#222;color:#282018;font:16px/1.5 system-ui,sans-serif}
+.card{max-width:440px;margin:auto;padding:16px;border:5px solid #6b9852;border-radius:18px;background:#fff9ef;box-shadow:0 8px 24px #0005}
+header{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+h1,h2,p{margin:0 0 10px}
+h1{font-size:1.6rem}
+h2{font-size:1.05rem}
+.art{display:block;width:100%;height:auto;background:#eee;border:2px solid #6b9852}
+.artwork{width:100%;aspect-ratio:4/3;background:#eee;border:2px solid #6b9852}
+.artwork:has(.art[src]:not([src=""])){aspect-ratio:auto;background:none;border:0}
+.art[src=""]{display:none}
+.meta{font-size:.9rem;margin:8px 0 16px}
+section{border-top:1px solid #d4c6b4;padding-top:12px;margin-top:12px}
+footer{margin-top:16px;font-size:.8rem}
 </style>
 </body>
 </html>
