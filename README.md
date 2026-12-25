@@ -48,9 +48,9 @@ Other fields are optional unless the template marks them required. Additional lo
 - The predecessor and successor must be exactly one stage apart. Repeat the Evolves into entry for branching evolution lines.
 - Evolution requirements are not yet standardized; use clear descriptive text.
 
-### Combat labels
+### Combat stats and labels
 
-Use explicit labels so readers can distinguish card stats: Health, Damage, Energy cost and Effect. For example, `Damage: 10` and `Energy cost: 2`.
+Every creature has a Health stat and a Speed stat. Use explicit labels so readers can distinguish card stats: Health, Speed, Damage, Energy cost and Effect. Speed is a relative measure of how quickly a creature can move and react; higher values mean faster creatures. There is no fixed maximum Speed value yet, and exact battle timing rules are not defined. For example, `Health: 80`, `Speed: 5`, `Damage: 10` and `Energy cost: 2`.
 
 ## Security and compatibility
 
