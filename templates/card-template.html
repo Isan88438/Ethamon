@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unnamed Card</title>
+  <!-- CARD TEMPLATE v1
+       Copy this file to create a card. Keep the data and visible text in sync.
+       You can open it directly in a browser; no internet is required.
+       Keep your original image and this template as backups. -->
+  <style>
+    :root { --element: #d66a3b; --paper: #fff9ef; --ink: #282018; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px; background: #222; color: var(--ink);
+           font: 16px/1.5 system-ui, sans-serif; }
+    .card { max-width: 440px; margin: auto; padding: 16px;
+            border: 5px solid var(--element); border-radius: 18px;
+            background: var(--paper); box-shadow: 0 8px 24px #0005; }
+    header { display: flex; justify-content: space-between; gap: 10px;
+             align-items: baseline; }
+    h1, h2, p { margin: 0 0 10px; }
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.05rem; }
+    .art { width: 100%; aspect-ratio: 4/3; object-fit: contain;
+           background: #eee; border: 2px solid var(--element); }
+    .meta { color: #51443a; font-size: .9rem; margin: 8px 0 16px; }
+    section { border-top: 1px solid #d4c6b4; padding-top: 12px; margin-top: 12px; }
+    footer { margin-top: 16px; font-size: .8rem; }
+  </style>
+</head>
+<body>
+
+<!-- MACHINE-READABLE CARD DATA
+     This section is intended for a future game importer.
+     Use valid JSON: double quotes, no comments inside the JSON, no trailing commas.
+     Required for this template: formatVersion, id, name, type, elements.
+     IDs should be lowercase, unique, and contain letters, numbers and hyphens.
+     Use official element names in lowercase. Use ["neutral"] for no element.
+     Other fields can be omitted when they don't apply.
+     Arrays such as attacks, abilities, tags and elements can have multiple entries.
+     When inserting text, escape quotes and newlines as required by JSON.
+     Do not put a literal closing script tag inside any JSON string.
+     The importer must validate values and treat them as data, not executable code. -->
+<script type="application/json" id="card-data">
+{
+  "formatVersion": 1,
+  "id": "example-emberfox",
+  "name": "Emberfox",
+  "creator": "Your creator name",
+  "type": "creature",
+  "elements": ["fire"],
+  "rarity": "common",
+  "health": 80,
+  "species": "Ember fox",
+  "stage": "basic",
+  "evolvesFrom": null,
+  "evolvesTo": [],
+  "attacks": [
+    {
+      "name": "Flame Tail",
+      "cost": 2,
+      "damage": 30,
+      "description": "Burn the opposing creature."
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Warm Fur",
+      "description": "This creature is comfortable in cold environments."
+    }
+  ],
+  "tags": ["fox", "volcano"],
+  "custom": {}
+}
+</script>
+
+<article class="card">
+  <!-- Change the name here and in the JSON above. -->
+  <header>
+    <h1>Emberfox</h1>
+    <strong>80 HP</strong>
+  </header>
+
+  <!-- ARTWORK
+       Replace the entire src value with a data URL from your image.
+       It begins with data:image/png;base64, or data:image/jpeg;base64,
+       followed by the complete Base64 text, without spaces or line breaks.
+       Keep the quotation marks around it. Do not replace alt.
+       Until then this displays a small embedded placeholder. -->
+  <img class="art" alt="Artwork of Emberfox"
+       src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23eee'/%3E%3Ctext x='200' y='150' text-anchor='middle' fill='%23666' font-family='sans-serif' font-size='20'%3EInsert your artwork here%3C/text%3E%3C/svg%3E">
+
+  <!-- Edit these labels and keep them consistent with the JSON. -->
+  <p class="meta">Fire · Creature · Common · Basic</p>
+
+  <section>
+    <h2>Flame Tail — 30 damage</h2>
+    <p>Cost: 2 energy</p>
+    <p>Burn the opposing creature.</p>
+    <!-- Copy this section to display another attack.
+         Also add the attack to the JSON attacks array above. -->
+  </section>
+
+  <section>
+    <h2>Ability: Warm Fur</h2>
+    <p>This creature is comfortable in cold environments.</p>
+  </section>
+
+  <!-- OPTIONAL CREATIVE WRITING
+       Add as many sections as you want: habitat, history, personality,
+       relationships, creator notes, or other information.
+       These sections are for reading and do not automatically affect gameplay. -->
+  <section>
+    <h2>Description</h2>
+    <p>A small fox that lives near volcanic mountains.</p>
+  </section>
+
+  <section>
+    <h2>Lore</h2>
+    <p>Emberfox uses its warm tail to communicate with its family.</p>
+  </section>
+
+  <footer>Created by Your creator name · example-emberfox</footer>
+</article>
+</body>
+</html>
