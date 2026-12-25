@@ -7,19 +7,9 @@
 1. Copy `templates/card-template.html` into the cards folder.
 2. Rename it to a unique lowercase filename, for example emberfox.html.
 3. Edit the labelled HTML sections directly. No JSON editing is needed.
-4. Convert your artwork to a PNG or JPEG data URL and replace the placeholder image src.
+4. Add your artwork using the instructions in the template's artwork section.
 5. Open the card in your browser to preview it.
 6. Submit your card to the repository for review.
-
-## Adding artwork
-
-1. Save your artwork as a PNG or JPEG image. A 4:3 image fits the card artwork area best. Use original artwork or artwork you have permission to share.
-2. Open an image-to-Base64 converter and select your image. Copy the complete **data URL**, not just the Base64 characters. It should start with `data:image/png;base64,` or `data:image/jpeg;base64,`.
-3. Open your card HTML file in a text editor and find the `<img class="art"` tag.
-4. Replace everything between the quotes of `src="..."` with the complete data URL. Keep the quotes and do not add spaces or line breaks.
-5. The template starts with an empty `src=""`, so paste your data URL between those empty quotes. Change the `alt` text to describe your artwork. Save and preview the card.
-
-The image is embedded in the HTML, so the finished card can be opened offline without a separate image file. Keep your original image as a backup. If the artwork does not appear, check that you copied the full data URL and kept both quotation marks.
 
 ## Official elements
 
