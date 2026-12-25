@@ -50,7 +50,7 @@ Other fields are optional unless the template marks them required. Additional lo
 
 ### Combat labels
 
-Use explicit labels so readers can distinguish card stats: HP, Damage, Energy cost and Effect. For example, `Damage: 10` and `Energy cost: 2`.
+Use explicit labels so readers can distinguish card stats: Health, Damage, Energy cost and Effect. For example, `Damage: 10` and `Energy cost: 2`.
 
 ## Security and compatibility
 
