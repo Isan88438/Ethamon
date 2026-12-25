@@ -51,9 +51,16 @@ Other fields are optional unless the template marks them required. Additional lo
 
 - Stage 0 is the starting creature in an evolution line.
 - Stage 1 evolves from Stage 0, Stage 2 evolves from Stage 1, and so on, with no fixed maximum stage.
-- Each card must list its stage and what it evolves from. Stage 0 cards list `None`.
-- For evolved cards, include the previous creature's name and its HTML file path relative to the current card, for example `<a href="./emberfox.html">Emberfox</a>`.
-- The linked card must be exactly one stage lower. Multiple evolution branches are allowed.
+- Stage 0 cards have no predecessor and should omit the Evolves from section.
+- Stage 1 or higher cards must list the previous creature, its relative HTML file link, and the evolution requirement.
+- When a next-stage creature is known, list it under Evolves into with its relative HTML file link and requirement. Omit this section if no next evolution is defined.
+- Both sides of the evolution must state the same requirement. For example, if Greenaria evolves into another creature using a Nature Stone, the next card must say it evolves from Greenaria using a Nature Stone.
+- The predecessor and successor must be exactly one stage apart. Repeat the Evolves into entry for branching evolution lines.
+- Evolution requirements are not yet standardized; use clear descriptive text.
+
+### Combat labels
+
+Use explicit labels so readers can distinguish card stats: HP, Damage, Energy cost and Effect. For example, `Damage: 10` and `Energy cost: 2`.
 
 ## Security and compatibility
 
