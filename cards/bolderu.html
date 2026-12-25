@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bolderu</title>
+</head>
+<body>
+<article class="card">
+  <header>
+    <h1>Bolderu</h1>
+    <strong>Health: 300</strong>
+    <strong>Speed: 1</strong>
+  </header>
+  <div class="artwork">
+    <img class="art" alt="Artwork of Bolderu" src="">
+  </div>
+  <div class="meta">
+    <p>Type: Rock</p>
+    <p>Rarity: Epic</p>
+    <p>Stage: 1</p>
+  </div>
+  <section>
+    <h2>Evolves from</h2>
+    <p><a href="./roku.html">Roku</a></p>
+    <p>Requirement: Eat 10 large rocks in one sitting.</p>
+  </section>
+  <section>
+    <h2>Evolves into</h2>
+    <p><a href="./damagedu.html">Damagedu</a></p>
+    <p>Requirement: When Bolderu's Health falls to 10% or less during battle.</p>
+  </section>
+  <section>
+    <h2>Boulder Slam</h2>
+    <p>Damage: 30</p>
+    <p>Energy cost: 3</p>
+    <p>Effect: A heavy strike powered by its immense mass.</p>
+  </section>
+  <section>
+    <h2>Description</h2>
+    <p>A gigantic, heavily armoured evolution of Roku. Bolderu is exceptionally durable, but its enormous size makes it extremely slow.</p>
+  </section>
+  <footer>Created by Isan88438</footer>
+</article>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:24px;background:#222;color:#282018;font:16px/1.5 system-ui,sans-serif}
+.card{max-width:440px;margin:auto;padding:16px;border:5px solid #6b9852;border-radius:18px;background:#fff9ef;box-shadow:0 8px 24px #0005}
+header{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+h1,h2,p{margin:0 0 10px}
+h1{font-size:1.6rem}
+h2{font-size:1.05rem}
+.art{display:block;width:100%;height:auto;background:#eee;border:2px solid #6b9852}
+.artwork{width:100%;aspect-ratio:4/3;background:#eee;border:2px solid #6b9852}
+.artwork:has(.art[src]:not([src=""])){aspect-ratio:auto;background:none;border:0}
+.art[src=""]{display:none}
+.meta{font-size:.9rem;margin:8px 0 16px}
+section{border-top:1px solid #d4c6b4;padding-top:12px;margin-top:12px}
+footer{margin-top:16px;font-size:.8rem}
+</style>
+</body>
+</html>
