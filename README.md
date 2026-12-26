@@ -11,16 +11,13 @@
 5. Open the card in your browser to preview it.
 6. Submit your card to the repository for review.
 
-## Official elements
+## Elements
 
-Foundational elements: Fire, Water, Nature, Rock and Air.
+The main five elements are Nature, Fire, Water, Rock and Air.
 
-- Every card must have exactly one or two different official elements.
+- Every card must have exactly one or two different elements.
 - Future expansions may introduce additional elements.
 - Elements influence gameplay through attacks, abilities and effects.
-- Dual-element cards can combine the gameplay identities of both elements.
-- Ethamon has no universal elemental weaknesses or resistances.
-- Initial design identities (guidelines, not strict restrictions): Fire focuses on aggression and burning; Water on healing and adaptability; Nature on regeneration and growth; Rock on defence and endurance; Air on speed and movement.
 
 ## Card classification
 
