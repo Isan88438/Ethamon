@@ -18,6 +18,7 @@ The main five elements are Nature, Fire, Water, Rock and Air.
 - Every card must have exactly one or two different elements.
 - Future expansions may introduce additional elements.
 - Elements influence gameplay through attacks, abilities and effects.
+- Every ability has exactly one or two different elements.
 
 ## Card classification
 
