@@ -2,72 +2,57 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Put creature name here</title>
-<style>*{box-sizing:border-box}
-body{margin:0;padding:24px;background:#222;color:#282018;font:16px/1.5 system-ui,sans-serif}
-.card{--accent:#6b9852;max-width:440px;margin:auto;padding:16px;border:5px solid var(--accent);border-radius:18px;background:#fff9ef;box-shadow:0 8px 24px #0005}
-header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:14px}
-h1{flex:1 1 100%;font-size:1.6rem;margin:0 0 4px}
-header strong{font-size:.95rem}
-.artwork{width:100%;margin:0 0 12px}
-.artwork img{display:block;width:100%;height:auto;border:2px solid var(--accent);background:#eee;border-radius:8px}
-.meta{font-size:.9rem;margin:0 0 16px;padding:10px 12px;background:#f1eadf;border-radius:8px}
-.meta p{margin:0 0 4px}.meta p:last-child{margin-bottom:0}
-section{border-top:1px solid #d4c6b4;padding-top:12px;margin-top:12px}
-h2{font-size:1.05rem;margin:0 0 8px}
-section p{margin:0 0 8px}section p:last-child{margin-bottom:0}
-a{color:#245d87}
-footer{margin-top:16px;padding-top:10px;border-top:1px solid #d4c6b4;font-size:.8rem}</style>
 </head>
 <body>
-<article class="card" style="--accent:#6b9852">
-  <header>
-    <h1>Put creature name here</h1>
-    <strong>Health: Put Health amount here</strong>
-    <strong>Speed: Put Speed amount here</strong>
-    <strong>Energy: Put Energy amount here</strong>
-  </header>
-
-  <div class="artwork">
-    <img alt="Artwork of Put creature name here" src="data:image/png;base64,PUT_BASE64_HERE">
-  </div>
-
-  <div class="meta">
-    <p>Type: Put element type(s) here</p>
-    <p>Rarity: Put rarity here</p>
-    <p>Stage: Put stage number here</p>
-  </div>
-
-  <!-- Add an Evolves from section only for Stage 1 or higher. -->
-  <section>
-    <h2>Evolves from</h2>
-    <p><a href="./previous-creature.html">Put previous creature name here</a></p>
-    <p>Requirement: Put evolution requirement here</p>
-  </section>
-
-  <!-- Add an Evolves into section only when a next-stage creature is known. -->
-  <section>
-    <h2>Evolves into</h2>
-    <p><a href="./next-creature.html">Put next creature name here</a></p>
-    <p>Requirement: Put evolution requirement here</p>
-  </section>
-
-  <!-- Copy this section for each ability. -->
-  <section>
-    <h2>Put ability name here</h2>
-    <p>Element: Put ability element here</p>
-    <p>Damage: Put damage amount here</p>
-    <p>Energy cost: Put energy cost here</p>
-    <p>Effect: Put ability description here</p>
-  </section>
-
-  <section>
-    <h2>Description</h2>
-    <p>Put creature description here</p>
-  </section>
-
-  <footer>Created by Put creator name here</footer>
+<!-- EDIT THE CREATURE INFORMATION BELOW. KEEP THE PAGE STRUCTURE. -->
+<article class="card">
+<header>
+<h1>Put creature name here</h1>
+<strong>Health: 0</strong>
+<strong>Speed: 0</strong>
+<strong>Energy: 0</strong>
+</header>
+<main class="layout">
+<div class="visual">
+<div class="artwork"><img alt="Artwork of Put creature name here" src="data:image/png;base64,PUT_BASE64_HERE"></div>
+<div class="meta">
+<p>Type: Put element type(s) here</p>
+<p>Rarity: Put rarity here</p>
+<p>Stage: 0</p>
+</div>
+</div>
+<div class="details">
+<!-- Include Evolves from only for Stage 1 or higher. -->
+<section>
+<h2>Evolves from</h2>
+<p><a href="./previous-creature.html">Previous creature name</a></p>
+<p>Requirement: Put requirement here</p>
+</section>
+<!-- Include Evolves into only when a next evolution is known. -->
+<section>
+<h2>Evolves into</h2>
+<p><a href="./next-creature.html">Next creature name</a></p>
+<p>Requirement: Put requirement here</p>
+</section>
+<!-- Copy this section for each ability. -->
+<section>
+<h2>Ability name</h2>
+<p>Element: Put ability element here</p>
+<p>Damage: 0</p>
+<p>Energy cost: 0</p>
+<p>Effect: Put ability effect here</p>
+</section>
+<section>
+<h2>Description</h2>
+<p>Put creature description here.</p>
+</section>
+</div>
+</main>
+<footer>Created by Put creator name here</footer>
 </article>
+<!-- DO NOT TOUCH: PAGE LAYOUT AND RESPONSIVE STYLES. -->
+<style>*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#fff;color:#111;font:16px/1.5 system-ui,sans-serif}body{min-height:100vh}article.card{width:100%;min-height:100vh;margin:0;padding:clamp(16px,3vw,40px);display:flex;flex-direction:column}header{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 24px;padding-bottom:16px;border-bottom:1px solid #aaa}h1{flex:1 1 100%;font-size:clamp(1.8rem,4vw,3rem);line-height:1.1;margin:0 0 8px}header strong{font-size:1rem;font-weight:600}.layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);flex:1;padding-top:24px}.visual,.details{min-width:0}.artwork{margin:0 0 20px}.artwork img{display:block;width:100%;height:auto;max-height:62vh;object-fit:contain;object-position:center;background:#f3f3f3}.meta{margin:0;padding:12px 0;border-top:1px solid #aaa;border-bottom:1px solid #aaa}.meta p{margin:2px 0}.details section{padding:14px 0;border-bottom:1px solid #ccc}.details section:first-child{padding-top:0}h2{font-size:1.1rem;margin:0 0 8px}section p{margin:3px 0}a{color:inherit;text-decoration:underline}footer{margin-top:24px;padding-top:12px;border-top:1px solid #aaa;font-size:.85rem}@media(max-width:760px){article.card{padding:16px}.layout{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:18px}.artwork img{max-height:48vh}header{gap:6px 16px}}</style>
 </body>
 </html>
