@@ -1,16 +1,27 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Put creature name here</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Put creature name here</title>
+<style>*{box-sizing:border-box}
+body{margin:0;padding:24px;background:#222;color:#282018;font:16px/1.5 system-ui,sans-serif}
+.card{--accent:#6b9852;max-width:440px;margin:auto;padding:16px;border:5px solid var(--accent);border-radius:18px;background:#fff9ef;box-shadow:0 8px 24px #0005}
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:14px}
+h1{flex:1 1 100%;font-size:1.6rem;margin:0 0 4px}
+header strong{font-size:.95rem}
+.artwork{width:100%;margin:0 0 12px}
+.artwork img{display:block;width:100%;height:auto;border:2px solid var(--accent);background:#eee;border-radius:8px}
+.meta{font-size:.9rem;margin:0 0 16px;padding:10px 12px;background:#f1eadf;border-radius:8px}
+.meta p{margin:0 0 4px}.meta p:last-child{margin-bottom:0}
+section{border-top:1px solid #d4c6b4;padding-top:12px;margin-top:12px}
+h2{font-size:1.05rem;margin:0 0 8px}
+section p{margin:0 0 8px}section p:last-child{margin-bottom:0}
+a{color:#245d87}
+footer{margin-top:16px;padding-top:10px;border-top:1px solid #d4c6b4;font-size:.8rem}</style>
 </head>
 <body>
-<!-- CARD TEMPLATE
-     Replace the placeholder text with your own card details.
-     Keep the labels and HTML structure. -->
-
-<article class="card">
+<article class="card" style="--accent:#6b9852">
   <header>
     <h1>Put creature name here</h1>
     <strong>Health: Put Health amount here</strong>
@@ -18,55 +29,35 @@
     <strong>Energy: Put Energy amount here</strong>
   </header>
 
-  <!-- ADDING ARTWORK
-       1. Choose a PNG or JPEG image of your creature.
-       2. Open an image-to-Base64 converter and select your image.
-       3. Copy the complete data URL, not just the Base64 characters.
-       4. Paste it between the quotation marks in src="" below.
-       5. Change the alt text to describe your artwork.
-
-       The data URL should begin with:
-       data:image/png;base64,
-       or data:image/jpeg;base64,
-
-       Keep both quotation marks. Do not add spaces or line breaks
-       inside the data URL. The image is embedded in this HTML file,
-       so the card can be opened offline. Keep your original image
-       as a backup. -->
   <div class="artwork">
-    <img class="art" alt="Describe your creature artwork here" src="">
+    <img alt="Artwork of Put creature name here" src="data:image/png;base64,PUT_BASE64_HERE">
   </div>
 
-  <!-- CARD DETAILS: Choose one or two different elements.
-       Choose a rarity and enter the creature's evolution stage. -->
   <div class="meta">
     <p>Type: Put element type(s) here</p>
     <p>Rarity: Put rarity here</p>
     <p>Stage: Put stage number here</p>
   </div>
 
-  <!-- EVOLVES FROM: Stage 0 has no previous creature.
-       For Stage 1 or higher, replace this comment with:
-       <section>
-         <h2>Evolves from</h2>
-         <p><a href="./previous-creature.html">Put previous creature name here</a></p>
-         <p>Requirement: Put evolution requirement here</p>
-       </section>
-       Link to the creature's HTML file. -->
+  <!-- Add an Evolves from section only for Stage 1 or higher. -->
+  <section>
+    <h2>Evolves from</h2>
+    <p><a href="./previous-creature.html">Put previous creature name here</a></p>
+    <p>Requirement: Put evolution requirement here</p>
+  </section>
 
-  <!-- EVOLVES INTO: Add this section if this creature can evolve.
-       Repeat the section for each possible evolution:
-       <section>
-         <h2>Evolves into</h2>
-         <p><a href="./next-creature.html">Put next creature name here</a></p>
-         <p>Requirement: Put evolution requirement here</p>
-       </section> -->
+  <!-- Add an Evolves into section only when a next-stage creature is known. -->
+  <section>
+    <h2>Evolves into</h2>
+    <p><a href="./next-creature.html">Put next creature name here</a></p>
+    <p>Requirement: Put evolution requirement here</p>
+  </section>
 
-  <!-- ability: Copy this section for each additional ability. -->
+  <!-- Copy this section for each ability. -->
   <section>
     <h2>Put ability name here</h2>
     <p>Element: Put ability element here</p>
-     <p>Damage: Put damage amount here</p>
+    <p>Damage: Put damage amount here</p>
     <p>Energy cost: Put energy cost here</p>
     <p>Effect: Put ability description here</p>
   </section>
@@ -78,23 +69,5 @@
 
   <footer>Created by Put creator name here</footer>
 </article>
-
-<!-- DO NOT EDIT BELOW THIS LINE. -->
-<style>
-*{box-sizing:border-box}
-body{margin:0;padding:24px;background:#222;color:#282018;font:16px/1.5 system-ui,sans-serif}
-.card{max-width:440px;margin:auto;padding:16px;border:5px solid #6b9852;border-radius:18px;background:#fff9ef;box-shadow:0 8px 24px #0005}
-header{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
-h1,h2,p{margin:0 0 10px}
-h1{font-size:1.6rem}
-h2{font-size:1.05rem}
-.art{display:block;width:100%;height:auto;background:#eee;border:2px solid #6b9852}
-.artwork{width:100%;aspect-ratio:4/3;background:#eee;border:2px solid #6b9852}
-.artwork:has(.art[src]:not([src=""])){aspect-ratio:auto;background:none;border:0}
-.art[src=""]{display:none}
-.meta{font-size:.9rem;margin:8px 0 16px}
-section{border-top:1px solid #d4c6b4;padding-top:12px;margin-top:12px}
-footer{margin-top:16px;font-size:.8rem}
-</style>
 </body>
 </html>
