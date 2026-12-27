@@ -18,6 +18,8 @@ The primary elements are Nature, Fire, Rock, Water and Air.
 There are also secondary elements, which are subtypes of the primary elements.
 The secondary elements are Poison (subtype of nature) and Ice (subtype of water).
 
+- Poison is an individual element separate from general Nature. Use Poison for specifically poisonous cards and attacks.
+- Nature and Poison are distinct for classification; each counts as one element.
 - Every card must have exactly one or two different elements.
 - Future expansions may introduce additional elements.
 - Elements influence gameplay through attacks, abilities and effects.
