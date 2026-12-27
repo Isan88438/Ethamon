@@ -13,7 +13,10 @@
 
 ## Elements
 
-The main five elements are Nature, Fire, Water, Rock and Air.
+The primary elements are Nature, Fire, Rock, Water and Air.
+
+There are also secondary elements, which are subtypes of the primary elements.
+The secondary elements are Poison (subtype of nature) and Ice (subtype of water).
 
 - Every card must have exactly one or two different elements.
 - Future expansions may introduce additional elements.
