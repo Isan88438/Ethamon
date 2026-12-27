@@ -13,17 +13,28 @@
 
 ## Elements
 
-The primary elements are Nature, Fire, Rock, Water and Air.
+Ethamon has two categories of elements: primary elements and secondary elements.
 
-There are also secondary elements, which are subtypes of the primary elements.
-The secondary elements are Poison (subtype of nature) and Ice (subtype of water).
+Primary elements are the core elements of Ethamon. There are five primary elements:
 
-- Poison is an individual element separate from general Nature. Use Poison for specifically poisonous cards and attacks.
-- Nature and Poison are distinct for classification; each counts as one element.
-- Every card must have exactly one or two different elements.
-- Future expansions may introduce additional elements.
+- Nature
+- Fire
+- Rock
+- Water
+- Air
+
+Secondary elements are related to primary elements but are treated as distinct elements. Currently, there are two secondary elements:
+
+- Poison — related to Nature.
+- Ice — related to Water.
+
+### Element rules
+
+- Every card must have one or two different elements.
+- Every ability must have one or two different elements.
+- A secondary element counts as its own element, not as its associated primary element.
 - Elements influence gameplay through attacks, abilities and effects.
-- Every ability has exactly one or two different elements.
+- Future expansions may introduce additional secondary elements.
 
 ## Card classification
 
